@@ -39,7 +39,7 @@ module Uuid : sig
       duplicates *)
   val of_string : string -> t
 
-  val%template to_string : t -> string [@@alloc a @ m = (stack @ local, heap @ global)]
+  val%template to_string : t -> string [@@alloc a @ m = (stack_local, heap @ global)]
 end
 
 (** group of mutually recursive type definitions *)
